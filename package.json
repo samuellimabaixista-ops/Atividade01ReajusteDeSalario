@@ -1,0 +1,30 @@
+{
+  "name": "atividade01reajustedesalario",
+  "version": "1.0.0",
+  "description": "Atividade 01 - Reajuste de Salário usando Node + express",
+  "keywords": [
+    "HTTP",
+    "express",
+    "node",
+    "PPI"
+  ],
+  "homepage": "https://github.com/samuellimabaixista-ops/Atividade01ReajusteDeSalario#readme",
+  "bugs": {
+    "url": "https://github.com/samuellimabaixista-ops/Atividade01ReajusteDeSalario/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuellimabaixista-ops/Atividade01ReajusteDeSalario.git"
+  },
+  "license": "ISC",
+  "author": "Samuel Lima",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
